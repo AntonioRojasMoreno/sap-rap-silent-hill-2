@@ -38,7 +38,10 @@ to a real business process (simplified SAP MM: stock and goods movements).
 - When I paste an activation error: explain the cause in 2 lines, then rewrite the
   **whole** corrected staging file.
 - When I confirm a milestone: append its decisions to `docs/decisions.md` and
-  update `docs/STATUS.md`.
+  update `docs/STATUS.md`. Then, without asking, commit and push to `origin/main`
+  with the commit message proposed for that milestone. Only the files you own
+  (`docs/`, `README.md`) and abapGit changes already in `src/`; never `staging/`.
+  If the push fails, report the error and do not force-push.
 - **End of session:** when I say "cerramos", update `docs/STATUS.md` with current
   milestone, objects created and activated (name + type), open problems and the exact
   next step. Next session starts by reading it.
