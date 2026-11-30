@@ -44,7 +44,9 @@ to a real business process (simplified SAP MM: stock and goods movements).
   If the push fails, report the error and do not force-push.
 - **End of session:** when I say "cerramos", update `docs/STATUS.md` with current
   milestone, objects created and activated (name + type), open problems and the exact
-  next step. Next session starts by reading it.
+  next step. Then, without asking, commit only `docs/STATUS.md` with message
+  `docs: update status at session close` and push to `origin/main` (same push
+  rules as milestone approval). Next session starts by reading it.
 
 ## Rules
 
