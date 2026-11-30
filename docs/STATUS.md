@@ -1,7 +1,7 @@
 # Status
 
 **Current milestone:** 0 — Design — **approved** on 2026-11-30. Next: milestone 1.
-**Last update:** 2026-11-30 (design review applied)
+**Last update:** 2026-11-30 (session closed after milestone 0 approval; design committed in `ccc78ad`)
 
 ## Objects created and activated
 
@@ -25,7 +25,7 @@ Check before the milestone that needs them:
 
 ## Open problems
 
-None.
+None. Open verifications V-1 to V-9 above are not problems yet; each is checked before its milestone.
 
 ## Next step
 
